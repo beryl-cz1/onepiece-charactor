@@ -1,0 +1,825 @@
+442
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Seamars(cover)
+Brook
+Enel(cover)
+
+443
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Enel(cover)
+Spacey(cover, K.O.)
+Macro (Automaton)(cover, K.O.)
+Galaxy(cover, K.O.)
+Cosmo(cover, K.O.)
+Seamars(cover, K.O.)
+Brook
+
+444
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Absalom
+Cerberus
+Hildon
+Brook(image)
+Enel(cover)
+
+445
+Nami
+Usopp
+Tony Tony Chopper
+Hogback(silhouette)
+Hildon
+Unigaro
+MocDonald
+Space Pirates(cover)
+
+446
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Hogback
+Absalom
+Cerberus
+Victoria Cindry
+
+447
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Hogback
+Absalom(invisible)
+Perona(ghost)
+Cerberus
+Hildon
+Buhichuck
+Surprise Zombies
+MocDonald
+Unigaro
+Enel(cover)
+Space Pirates(cover)
+
+448
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Victoria Cindry(image)
+Soldier Zombies
+Surprise Zombies
+Cerberus
+Ryuma 
+Spoil
+Spacey(cover, K.O.)
+Tsukimi(cover, flashback)
+
+449
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Gecko Moria(silhouette)
+Hogback
+Absalom
+Perona
+Kumashi
+Victoria Cindry
+Ryuma (Zombie)
+Soldier Zombies
+Gyoro, Nin, and Bao
+Spoil
+
+450
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Hogback
+Absalom
+Victoria Cindry
+Buhichuck
+Ryuma (Zombie)
+John
+Ganzui
+Gill Bastar
+Tsukimi(cover, flashback)
+Spacey(cover, flashback)
+Macro (Automaton)(cover, flashback)
+Galaxy(cover, flashback)
+Cosmo(cover, flashback)
+
+451
+Monkey D. Luffy
+Nami
+Usopp
+Tony Tony Chopper
+Nico Robin
+Franky
+Absalom
+Perona
+Kumashi
+Buhichuck
+John
+Charlotte Lola (Zombie)
+Hippo Gentleman
+Risky Brothers (Zombies)
+Inuppe
+Tsukimi(cover, flashback)
+Spacey(cover, flashback)
+Galaxy(cover, flashback)
+
+452
+Monkey D. Luffy
+Nico Robin
+Franky
+Buhichuck
+John
+Ganzui
+Jigoro
+Tararan
+Tsukimi(cover, flashback, deceased)
+Spacey(cover, flashback)
+Macro (Automaton)(cover, flashback)
+Galaxy(cover, flashback)
+Cosmo(cover, flashback)
+
+453
+Monkey D. Luffy(image)
+Roronoa Zoro(image)
+Nami
+Usopp
+Sanji(image)
+Tony Tony Chopper
+Nico Robin
+Franky
+Inuppe
+Hippo Gentleman
+Absalom
+Charlotte Lola (Zombie)
+Tararan
+Jigoro
+John
+Ganzui
+Brook
+Spacey(cover, flashback)
+Macro (Automaton)(cover, flashback)
+Galaxy(cover, flashback)
+Cosmo(cover, flashback)
+
+454
+Monkey D. Luffy(cover)
+Nami
+Usopp
+Sanji(cover)
+Tony Tony Chopper
+Nico Robin
+Franky
+Absalom
+Perona
+Charlotte Lola (Zombie)
+Hildon
+Kumashi
+Tararan
+Brook
+
+455
+Monkey D. Luffy
+Nami
+Usopp
+Tony Tony Chopper
+Nico Robin
+Franky
+Gecko Moria
+Hogback
+Absalom
+Perona
+Tararan
+Cerberus(flashback)
+MocDonald(flashback)
+Jigoro(image)
+Gyoro, Nin, and Bao
+Victoria Cindry
+Kumashi
+Brook
+Spacey(cover, flashback)
+Macro (Automaton)(cover, flashback)
+Galaxy(cover, flashback)
+Cosmo(cover, flashback)
+Space Pirates(cover, flashback)
+
+456
+Monkey D. Luffy(K.O.)
+Nami
+Usopp
+Tony Tony Chopper
+Nico Robin
+Franky
+Gecko Moria
+Hogback
+Absalom
+Perona
+Ryuma (Zombie)
+Victoria Cindry
+Kumashi
+Jigoro
+Tararan(K.O.)
+John
+Gyoro, Nin, and Bao
+Oars(deceased)
+Brook
+Spacey(cover)
+Macro (Automaton)(cover, flashback)
+Galaxy(cover, flashback)
+Cosmo(cover, flashback)
+Space Pirates(cover, flashback)
+
+457
+Monkey D. Luffy(cover)
+Nami
+Usopp
+Sanji(cover)
+Tony Tony Chopper
+Nico Robin
+Franky
+Gecko Moria
+Hogback
+Absalom
+Perona
+Oars
+Victoria Cindry
+Kumashi
+Gyoro, Nin, and Bao
+
+458
+Monkey D. Luffy
+Roronoa Zoro
+Nami(K.O.)
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Gecko Moria
+Hogback
+Absalom
+Perona
+Oars
+Ryuma (Zombie)
+Victoria Cindry
+Kumashi
+Brook
+Spacey(cover)
+
+459
+Monkey D. Luffy
+Roronoa Zoro
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Ryuma (Zombie)
+Jigoro(image)
+Tararan(flashback, K.O.)
+Brook
+Laboon(flashback)
+Crocus(flashback)
+Enel(cover)
+Space Pirates(cover)
+
+460
+Monkey D. Luffy
+Roronoa Zoro
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Gecko Moria
+Hogback
+Perona
+Oars
+Victoria Cindry
+Hildon
+Kumashi
+Jigoro
+John
+Ganzui
+Spoil(flashback)
+Enel(cover)
+Space Pirates(cover, K.O.)
+
+461
+Monkey D. Luffy
+Nami(K.O.)
+Roronoa Zoro
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Gecko Moria
+Hogback
+Absalom
+Perona
+Oars
+Victoria Cindry
+Kumashi
+Jigoro
+Inuppe
+Hippo Gentleman
+Enel(cover)
+Spacey(cover)
+Macro (Automaton)(cover, K.O.)
+Galaxy(cover, K.O.)
+Cosmo(cover, K.O.)
+
+462
+Roronoa Zoro
+Nami(K.O.)
+Usopp
+Sanji
+Franky
+Absalom
+Perona
+Oars
+Ryuma (Zombie)
+Kumashi
+Ganzui
+Brook
+Enel(cover)
+Spacey(cover)
+Macro (Automaton)(cover)
+Galaxy(cover)
+Cosmo(cover)
+Laboon(image)
+
+463
+Monkey D. Luffy
+Nami(K.O)
+Sanji
+Gecko Moria
+Absalom
+Oars(image)
+Inuppe(image)
+Enel(cover)
+
+464
+Monkey D. Luffy(cover)
+Roronoa Zoro(cover)
+Nami(K.O.)
+Usopp
+Sanji
+Tony Tony Chopper(cover)
+Nico Robin(cover)
+Franky(cover)
+Absalom
+Perona
+Kumashi
+
+465
+Roronoa Zoro(flashback)
+Usopp
+Sanji(flashback)
+Franky(flashback)
+Perona
+Kumashi
+Enel(cover)
+
+466
+Roronoa Zoro
+Usopp
+Franky
+Perona
+Hippo Gentleman
+Ryuma (Zombie)
+Brook
+Enel(cover)
+
+467
+Roronoa Zoro
+Franky
+Ryuma (Zombie)
+Brook
+Enel(cover)
+
+468
+Tony Tony Chopper
+Nico Robin
+Gecko Moria(flashback)
+Hogback
+Absalom(flashback)
+Perona(flashback)
+Victoria Cindry
+Jigoro
+Inuppe
+Automata(cover)
+
+469
+Monkey D. Luffy
+Roronoa Zoro
+Nami(K.O)
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Gecko Moria
+Hogback
+Absalom
+Perona(K.O.)
+Victoria Cindry
+Oars
+MocDonald
+Brook
+Enel(cover)
+Automata(cover)
+Spacey(cover)
+Macro (Automaton)(cover)
+Galaxy(cover)
+Cosmo(cover)
+
+470
+Monkey D. Luffy
+Roronoa Zoro
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Gecko Moria
+Oars
+Brook
+Enel(cover)
+Spacey(cover)
+Macro (Automaton)(cover)
+Galaxy(cover)
+Cosmo(cover)
+
+471
+Monkey D. Luffy(cover)
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Absalom
+Perona
+Oars
+Charlotte Lola (Zombie)
+Brook(K.O)
+
+472
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Absalom(flashback)
+Perona
+Bartholomew Kuma
+Oars
+Charlotte Lola (Zombie)(flashback)
+Enel(cover)
+Spacey(cover)
+Macro (Automaton)(cover)
+Galaxy(cover)
+Cosmo(cover)
+
+473
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Bartholomew Kuma
+Perona
+Oars
+Risky Brothers (Zombies)
+Unigaro
+Enel(cover)
+Spacey(cover)
+Macro (Automaton)(cover)
+Galaxy(cover)
+Cosmo(cover)
+Automata(cover)
+
+474
+Monkey D. Luffy
+Roronoa Zoro
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Bartholomew Kuma
+Gecko Moria
+Oars
+Gyoro, Nin, and Bao
+Brook
+Enel(cover)
+Spacey(cover)
+Macro (Automaton)(cover)
+Galaxy(cover)
+Cosmo(cover)
+Automata(cover)
+
+475
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Risky Brothers
+Gecko Moria
+Oars
+Brook
+
+476
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky(K.O.)
+Charlotte Lola
+Risky Brothers
+Gecko Moria
+Oars
+Brook
+
+477
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Gecko Moria
+Oars
+
+478
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji(K.O)
+Tony Tony Chopper(K.O)
+Nico Robin(K.O)
+Franky(K.O)
+Gecko Moria
+Oars
+Brook(K.O.)
+
+479
+Monkey D. Luffy
+Roronoa Zoro(K.O.)
+Nami
+Usopp
+Sanji(K.O.)
+Tony Tony Chopper(K.O.)
+Nico Robin(K.O.)
+Franky(K.O.)
+Charlotte Lola
+Risky Brothers
+Gecko Moria
+Oars
+Hildon
+Buhichuck
+Brook(K.O.)
+
+480
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Charlotte Lola
+Risky Brothers
+Gecko Moria(K.O.)
+Oars
+Brook
+
+481
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Gecko Moria
+Charlotte Lola
+Risky Brothers
+Absalom(K.O.)
+Oars
+Victoria Cindry
+Hildon
+Charlotte Lola (Zombie)
+Jigoro(K.O.)
+Inuppe(K.O.)
+Buhichuck(K.O.)
+John(K.O.)
+Ganzui(K.O.)
+Gyoro, Nin, and Bao
+Risky Brothers (Zombies)(K.O.)
+Cerberus
+Unigaro
+MocDonald
+Brook
+
+482
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Charlotte Lola
+Risky Brothers
+Gecko Moria
+MocDonald(K.O.)
+Brook
+
+483
+Monkey D. Luffy(K.O.)
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Gecko Moria(K.O.)
+Hogback
+Absalom
+Charlotte Lola
+Risky Brothers
+Bartholomew Kuma
+Goo
+Asahija
+Charlotte Lola (Zombie)(K.O.)
+Brook
+Margarita
+Egana
+Spoil
+
+484
+Monkey D. Luffy(K.O.)
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Charlotte Lola
+Risky Brothers
+Bartholomew Kuma
+Brook
+Nefertari Vivi(cover)
+
+485
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Charlotte Lola
+Risky Brothers
+Bartholomew Kuma
+Vegapunk(image)
+Brook
+Karoo(cover)
+Matsuge(cover)
+Super Spot-Billed Duck Troops(cover)
+
+486
+Monkey D. Luffy
+Roronoa Zoro(K.O.)
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Gecko Moria(K.O.)
+Hogback
+Absalom
+Charlotte Lola
+Risky Brothers
+Yorki(flashback)
+Gyoro, Nin, and Bao(image)
+Brook
+Laboon(flashback)
+Kokoro(cover)
+Chimney(cover)
+Gonbe(cover)
+Yokozuna(cover)
+
+487
+Yorki
+Brook
+Mizuta Madaisuki
+Laboon
+Iceburg(cover)
+Tyrannosaurus(cover)
+Peepley Lulu(cover)
+Crocus
+Alice(cover)
+
+488
+Monkey D. Luffy
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Franky
+Charlotte Lola
+Risky Brothers
+Yorki(flashback)
+Mizuta Mawaritosuki(flashback)
+Laboon(flashback)
+Paulie(cover)
+Brook
+
+489
+Monkey D. Luffy
+Roronoa Zoro
+Nami
+Usopp
+Sanji
+Tony Tony Chopper
+Nico Robin
+Franky
+Brook
+Charlotte Lola
+Risky Brothers
+Yorki(flashback)
+Portgas D. Ace(flashback)
+Crocus
+Laboon
+Spoil
+
