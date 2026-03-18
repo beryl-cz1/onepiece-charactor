@@ -139,10 +139,16 @@ first_page_index = chapter_index * pages_per_chapter + 1
 volume_str = str(volume_found).zfill(3)
 page_str = str(first_page_index).zfill(3)
 
+# ===== 确定文件夹名称 =====
+if volume_found >= 100:
+    folder_name = f"{volume_str}-简中"
+else:
+    folder_name = volume_str
+
 # ===== 拼接路径 =====
 img_path = os.path.join(
     image_root,
-    volume_str,
+    folder_name,
     f"One Piece {volume_str}_{page_str}.jpg"
 )
 

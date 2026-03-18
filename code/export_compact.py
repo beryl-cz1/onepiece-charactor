@@ -1,10 +1,10 @@
 import os
 from openpyxl import load_workbook
 
-input_file = "result.txt"
-output_file = "result_compact.txt"
+input_file = "../result.txt"
+output_file = "../result_compact.txt"
 
-excel_file = "人物出场话数-总.xlsx"
+excel_file = "../人物出场话数-总.xlsx"
 sheet_name = "人物-话数"
 write_col = 4   # 第 4 列（D）
 

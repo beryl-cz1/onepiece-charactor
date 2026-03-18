@@ -1,9 +1,9 @@
 from openpyxl import load_workbook
 
 # ===== 配置 =====
-excel_path = "人物出场话数-总.xlsx"
-output_txt = "result.txt"
-
+excel_path = "../人物出场话数-总.xlsx"
+output_txt = "../result.txt"
+ 
 #VALID_THEME = {2, 5, 7}
 VALID_COLORS = {
     "FFFFF2CC",  

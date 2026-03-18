@@ -61,10 +61,10 @@ from tqdm import tqdm
 API_URL = "https://onepiece.fandom.com/api.php"
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 
-EXCEL_FILE = "1/人物出场话数东海篇.xlsx"
-SHEET_NAME = "人物-话数东海篇"
-OUTPUT_FILE = "final_output.txt"
-NOT_FOUND_FILE = "not_found_names.txt"
+EXCEL_FILE = "../人物出场话数-总.xlsx"
+SHEET_NAME = "人物-话数"
+OUTPUT_FILE = "../final_output.txt"
+NOT_FOUND_FILE = "../not_found_names.txt"
 
 
 # ================= 检查页面是否存在 =================
@@ -146,12 +146,27 @@ def fetch_subpages(title):
 
 # ================= 提取章节 =================
 def extract_chapters(wikitext):
-    matches = re.findall(
-        r"\b(?:chap|chapter)\s*=\s*(\d+)",
-        wikitext,
-        re.IGNORECASE
-    )
-    return set(int(m) for m in matches)
+    chapters = set()
+    # 匹配 chap=数字|chap2=数字 或 chapter=数字|chapter2=数字 格式
+    range_pattern = r"\b(?:chap|chapter)(\d*)\s*=\s*(\d+)\|(?:chap|chapter)(\d*)\s*=\s*(\d+)"
+    range_matches = re.findall(range_pattern, wikitext, re.IGNORECASE)
+    for m in range_matches:
+        # m[0] 是第一个 chap 的后缀（空或数字），m[1] 是第一个数字
+        # m[2] 是第二个 chap 的后缀（空或数字），m[3] 是第二个数字
+        start = int(m[1])
+        end = int(m[3])
+        # 确保 start <= end
+        if start > end:
+            start, end = end, start
+        chapters.update(range(start, end + 1))
+    
+    # 匹配单个 chap=数字 或 chapter=数字
+    single_pattern = r"\b(?:chap|chapter)\s*=\s*(\d+)"
+    single_matches = re.findall(single_pattern, wikitext, re.IGNORECASE)
+    for m in single_matches:
+        chapters.add(int(m))
+    
+    return chapters
 
 
 # ================= 合并连续区间 =================
@@ -222,11 +237,15 @@ with open(OUTPUT_FILE, "a", encoding="utf-8") as f, \
     for _, row in tqdm(df.iterrows(), total=len(df)):
 
         char_id = str(row[0]).strip()
-        cn_name = row[1]
-        en_name = row[2]
+        cn_name = str(row[1]) if pd.notna(row[1]) else ""
+        en_name = str(row[2]) if pd.notna(row[2]) else ""
 
         # 跳过已完成
         if char_id in finished_ids:
+            continue
+
+        # 跳过英文名称为空的行
+        if not en_name:
             continue
 
         all_chapters = set()
